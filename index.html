@@ -2,7 +2,7 @@
 <html lang="th">
 <head>
 <meta charset="UTF-8">
-<title>แบบฟอร์มตรวจ 5ส. - ตัวอย่าง</title>
+<title>แบบฟอร์มตรวจ 5ส. - ห้องชั่ง 1</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap');
 
@@ -137,16 +137,17 @@
 </head>
 <body>
 <div class="wrap">
+<div id="formScreen">
 
   <div class="header-card">
-    <h1>แบบฟอร์มตรวจ 5ส.</h1>
+    <h1>แบบฟอร์มตรวจ 5ส. — ห้องชั่ง 1</h1>
     <p>บริษัท มิตรผล ไบโอ-เพาเวอร์ จำกัด</p>
-    <span class="badge">ตัวอย่างโครงสร้าง Google Forms — คำนวณคะแนนอัตโนมัติ</span>
+    <span class="badge">18 ข้อ • คะแนนเต็ม 90 • บันทึกอัตโนมัติเข้า Google Sheet</span>
   </div>
 
   <div class="card">
     <div class="meta-row">
-      <div class="meta-field"><label>ชื่อพื้นที่</label><input type="text" id="area" placeholder="เช่น ห้องชั่ง MBP-PK"></div>
+      <div class="meta-field"><label>ชื่อพื้นที่</label><input type="text" id="area" placeholder="เช่น ห้องชั่ง 1 MBP-PK" value="ห้องชั่ง 1"></div>
       <div class="meta-field"><label>วันที่</label><input type="date" id="date"></div>
     </div>
     <div class="meta-row" style="margin-top:14px;">
@@ -157,95 +158,92 @@
 
   <!-- SECTION A -->
   <div class="card" data-section="A">
-    <div class="section-title">A. การรักษาสภาพ 5ส. และความปลอดภัยของพื้นที่ห้องชั่ง <span class="max">คะแนนเต็ม 25</span></div>
+    <div class="section-title">A. การรักษาสภาพ 5ส. และความปลอดภัยของพื้นที่ห้องชั่ง <span class="max">คะแนนเต็ม 35</span></div>
 
     <div class="item" data-item="1">
-      <div class="item-top"><span class="item-num">1</span><span class="item-title">บริเวณรอบเครื่องชั่ง</span></div>
-      <div class="item-desc">สะอาด ไม่มีเศษฝุ่น เศษดินโคลน หรือเศษเชื้อเพลิงตกค้าง</div>
+      <div class="item-top"><span class="item-num">1</span><span class="item-title">บริเวณรอบเครื่องชั่ง 1 สะอาด ไม่มีเศษเชื้อเพลิง เศษดินโคลน หรือสิ่งสกปรกตกค้าง</span></div>
       <div class="scale"></div>
     </div>
     <div class="item" data-item="2">
-      <div class="item-top"><span class="item-num">2</span><span class="item-title">ถนนและแนวขอบถนนรอบเครื่องชั่ง</span></div>
-      <div class="item-desc">สะอาด ไม่มีขยะ เศษไม้ กิ่งไม้ หรือวัชพืชรก</div>
+      <div class="item-top"><span class="item-num">2</span><span class="item-title">แนวร่องระบายน้ำหน้าสถานีดับเพลิงสะอาด ไม่มีเศษเชื้อเพลิง ฝุ่น ดินโคลน หรือตะกอนอุดตัน</span></div>
       <div class="scale"></div>
     </div>
     <div class="item" data-item="3">
-      <div class="item-top"><span class="item-num">3</span><span class="item-title">รางปลั๊กไฟ สายไฟ และอุปกรณ์ไฟฟ้า</span></div>
-      <div class="item-desc">อยู่ในสภาพปลอดภัย ไม่มีการชำรุดหรือสายไฟรั่วขาด</div>
+      <div class="item-top"><span class="item-num">3</span><span class="item-title">แนวถนนและแนวตาข่ายหน้าป้อม 52 ถึงหน้าสถานีดับเพลิงสะอาด ไม่มีขยะ เศษเชื้อเพลิง หรือวัชพืชสะสม</span></div>
       <div class="scale"></div>
     </div>
     <div class="item" data-item="4">
-      <div class="item-top"><span class="item-num">4</span><span class="item-title">หลอดไฟในห้องชั่ง</span></div>
-      <div class="item-desc">อยู่ในสภาพพร้อมใช้งาน ให้แสงสว่างเพียงพอ</div>
+      <div class="item-top"><span class="item-num">4</span><span class="item-title">แนวท่อน้ำดับเพลิงหลังห้องชั่งสะอาด ไม่มีเศษเชื้อเพลิง ดินโคลน หรือวัสดุสะสม</span></div>
       <div class="scale"></div>
     </div>
     <div class="item" data-item="5">
-      <div class="item-top"><span class="item-num">5</span><span class="item-title">แอร์ห้องชั่ง</span></div>
-      <div class="item-desc">อยู่ในสภาพปกติ ไม่มีน้ำหยด ลมเย็นเพียงพอ และไม่มีเสียงผิดปกติ</div>
+      <div class="item-top"><span class="item-num">5</span><span class="item-title">รางปลั๊กไฟ สายไฟ และอุปกรณ์ไฟฟ้าอยู่ในสภาพปลอดภัย ไม่มีการชำรุดหรือสายไฟรั่วขาด</span></div>
       <div class="scale"></div>
     </div>
-    <div class="subtotal">คะแนนรวมหมวด A: <span data-subtotal="A">0</span> / 25</div>
+    <div class="item" data-item="6">
+      <div class="item-top"><span class="item-num">6</span><span class="item-title">หลอดไฟภายในห้องชั่งใช้งานได้ปกติ ให้แสงสว่างเพียงพอ</span></div>
+      <div class="scale"></div>
+    </div>
+    <div class="item" data-item="7">
+      <div class="item-top"><span class="item-num">7</span><span class="item-title">แอร์ห้องชั่งอยู่ในสภาพปกติ ไม่มีน้ำหยด ลมเย็นเพียงพอ และไม่มีเสียงผิดปกติ</span></div>
+      <div class="scale"></div>
+    </div>
+    <div class="subtotal">คะแนนรวมหมวด A: <span data-subtotal="A">0</span> / 35</div>
   </div>
 
   <!-- SECTION B -->
   <div class="card" data-section="B">
-    <div class="section-title">B. สภาพความสะอาดของอุปกรณ์และเครื่องมือปฏิบัติงาน <span class="max">คะแนนเต็ม 35</span></div>
+    <div class="section-title">B. สภาพความสะอาดของอุปกรณ์และเครื่องมือปฏิบัติงาน <span class="max">คะแนนเต็ม 40</span></div>
 
-    <div class="item" data-item="6">
-      <div class="item-top"><span class="item-num">6</span><span class="item-title">เครื่องชั่ง 2</span></div>
-      <div class="item-desc">อยู่ในสภาพสะอาด พร้อมใช้งาน</div>
-      <div class="scale"></div>
-    </div>
-    <div class="item" data-item="7">
-      <div class="item-top"><span class="item-num">7</span><span class="item-title">คอมพิวเตอร์เครื่องชั่ง (หลัก)</span></div>
-      <div class="item-desc">อยู่ในสภาพพร้อมใช้งาน ใช้งานได้ตามปกติ ไม่พบปัญหาค้าง ช้า หรือระบบเครือข่ายขัดข้อง</div>
-      <div class="scale"></div>
-    </div>
     <div class="item" data-item="8">
-      <div class="item-top"><span class="item-num">8</span><span class="item-title">คอมพิวเตอร์เครื่องชั่ง (สำรอง)</span></div>
-      <div class="item-desc">อยู่ในสภาพพร้อมใช้งาน ใช้งานได้ตามปกติ และพร้อมทดแทนกรณีฉุกเฉิน</div>
+      <div class="item-top"><span class="item-num">8</span><span class="item-title">เครื่องชั่ง 1 สะอาด อยู่ในสภาพพร้อมใช้งาน</span></div>
       <div class="scale"></div>
     </div>
     <div class="item" data-item="9">
-      <div class="item-top"><span class="item-num">9</span><span class="item-title">จอแสดงผลเครื่องชั่ง</span></div>
-      <div class="item-desc">สะอาด และแสดงผลน้ำหนักถูกต้องตรงกับระบบ RMS</div>
+      <div class="item-top"><span class="item-num">9</span><span class="item-title">คอมพิวเตอร์เครื่องชั่ง (หลัก) อยู่ในสภาพพร้อมใช้งาน ใช้งานได้ตามปกติ ไม่พบปัญหาคอมค้าง ช้า หรือระบบเครือข่ายขัดข้อง</span></div>
       <div class="scale"></div>
     </div>
     <div class="item" data-item="10">
-      <div class="item-top"><span class="item-num">10</span><span class="item-title">จอไฟแสดงน้ำหนัก</span></div>
-      <div class="item-desc">สะอาด มองเห็นชัดเจน และใช้งานได้ปกติ</div>
+      <div class="item-top"><span class="item-num">10</span><span class="item-title">คอมพิวเตอร์เครื่องชั่ง (สำรอง) อยู่ในสภาพพร้อมใช้งาน ใช้งานได้ตามปกติ และพร้อมใช้งานทดแทนกรณีฉุกเฉิน</span></div>
       <div class="scale"></div>
     </div>
     <div class="item" data-item="11">
-      <div class="item-top"><span class="item-num">11</span><span class="item-title">เครื่องพิมพ์ QR Code</span></div>
-      <div class="item-desc">อยู่ในสภาพพร้อมใช้งาน และมีกระดาษเพียงพอ</div>
+      <div class="item-top"><span class="item-num">11</span><span class="item-title">จอแสดงผลเครื่องชั่งสะอาด แสดงผลน้ำหนักถูกต้องตรงกับระบบ RMS</span></div>
       <div class="scale"></div>
     </div>
     <div class="item" data-item="12">
-      <div class="item-top"><span class="item-num">12</span><span class="item-title">ตู้กดน้ำดื่ม</span></div>
-      <div class="item-desc">สะอาด ไม่มีฝุ่นเกาะ พร้อมใช้งาน</div>
+      <div class="item-top"><span class="item-num">12</span><span class="item-title">จอไฟแสดงน้ำหนักสะอาด มองเห็นชัดเจน และใช้งานได้ปกติ</span></div>
       <div class="scale"></div>
     </div>
-    <div class="subtotal">คะแนนรวมหมวด B: <span data-subtotal="B">0</span> / 35</div>
+    <div class="item" data-item="13">
+      <div class="item-top"><span class="item-num">13</span><span class="item-title">เครื่องพิมพ์ QR Code อยู่ในสภาพพร้อมใช้งาน และมีกระดาษเพียงพอ</span></div>
+      <div class="scale"></div>
+    </div>
+    <div class="item" data-item="14">
+      <div class="item-top"><span class="item-num">14</span><span class="item-title">กล้อง CCTV บริเวณหน้าเครื่องชั่ง 1 และกล้อง CCTV ห้องชั่ง 2 แสดงภาพได้ชัดเจน พร้อมใช้งาน</span></div>
+      <div class="scale"></div>
+    </div>
+    <div class="item" data-item="15">
+      <div class="item-top"><span class="item-num">15</span><span class="item-title">ตู้กดน้ำดื่มสะอาด ไม่มีฝุ่นเกาะ พร้อมใช้งาน</span></div>
+      <div class="scale"></div>
+    </div>
+    <div class="subtotal">คะแนนรวมหมวด B: <span data-subtotal="B">0</span> / 40</div>
   </div>
 
   <!-- SECTION C -->
   <div class="card" data-section="C">
     <div class="section-title">C. การจัดเก็บและมาตรฐานการปฏิบัติงาน <span class="max">คะแนนเต็ม 15</span></div>
 
-    <div class="item" data-item="13">
-      <div class="item-top"><span class="item-num">13</span><span class="item-title">การจัดวางพื้นที่ทำงานและอุปกรณ์</span></div>
-      <div class="item-desc">มีการจัดวางตามตำแหน่งที่กำหนด เป็นระเบียบเรียบร้อย</div>
+    <div class="item" data-item="16">
+      <div class="item-top"><span class="item-num">16</span><span class="item-title">เอกสาร แบบฟอร์ม และบันทึกการปฏิบัติงานจัดเก็บเป็นระเบียบ ค้นหาได้ง่าย</span></div>
       <div class="scale"></div>
     </div>
-    <div class="item" data-item="14">
-      <div class="item-top"><span class="item-num">14</span><span class="item-title">เอกสาร แบบฟอร์ม และบันทึก</span></div>
-      <div class="item-desc">จัดเก็บเป็นระเบียบ ค้นหาได้ง่าย</div>
+    <div class="item" data-item="17">
+      <div class="item-top"><span class="item-num">17</span><span class="item-title">ป้ายกำกับ ป้ายประชาสัมพันธ์ครบถ้วน เป็นปัจจุบัน</span></div>
       <div class="scale"></div>
     </div>
-    <div class="item" data-item="15">
-      <div class="item-top"><span class="item-num">15</span><span class="item-title">ป้ายกำกับและป้ายประชาสัมพันธ์</span></div>
-      <div class="item-desc">ครบถ้วน เป็นปัจจุบัน</div>
+    <div class="item" data-item="18">
+      <div class="item-top"><span class="item-num">18</span><span class="item-title">พื้นที่ทำงาน อุปกรณ์ และเครื่องใช้ภายในห้องชั่งจัดวางเป็นระเบียบ อยู่ในตำแหน่งที่เหมาะสม</span></div>
       <div class="scale"></div>
     </div>
     <div class="subtotal">คะแนนรวมหมวด C: <span data-subtotal="C">0</span> / 15</div>
@@ -253,7 +251,7 @@
 
   <div class="summary">
     <h2>สรุปผลการตรวจ</h2>
-    <div class="score-line"><span>คะแนนรวม (เต็ม 75)</span><span data-total>0</span></div>
+    <div class="score-line"><span>คะแนนรวม (เต็ม 90)</span><span data-total>0</span></div>
     <div class="grade-box grade-pending" data-grade>กรุณาให้คะแนนครบทุกข้อ</div>
   </div>
 
@@ -266,7 +264,7 @@
 
   <div class="note">
     หมายเหตุ: กรณีประเมินได้ 3 คะแนน หรือต่ำกว่า ผู้ตรวจประเมินต้องระบุรายละเอียดข้อบกพร่อง สาเหตุ และแนวทางการปรับปรุง<br>
-    เกณฑ์: 68–75 = ดีเยี่ยม (ผ่านมาตรฐาน) &nbsp;|&nbsp; 60–67 = ดี (ผ่านมาตรฐาน) &nbsp;|&nbsp; 53–59 = พอใช้ (ควรปรับปรุง) &nbsp;|&nbsp; ต่ำกว่า 53 = ไม่ผ่านมาตรฐาน (ควรปรับปรุงเร่งด่วน)
+    เกณฑ์: 81–90 = ดีเยี่ยม (ผ่านมาตรฐาน) &nbsp;|&nbsp; 72–80 = ดี (ผ่านมาตรฐาน) &nbsp;|&nbsp; 63–71 = พอใช้ (ควรปรับปรุง) &nbsp;|&nbsp; ต่ำกว่า 63 = ไม่ผ่านมาตรฐาน (ควรปรับปรุงเร่งด่วน)
   </div>
 
   <button id="submitBtn" style="
@@ -276,6 +274,22 @@
     ส่งแบบฟอร์ม
   </button>
   <div id="statusMsg" style="text-align:center;margin-top:10px;font-size:14px;"></div>
+
+</div>
+<!-- /formScreen -->
+
+<div id="thankyouScreen" style="display:none;text-align:center;padding:60px 24px;background:var(--card);border-radius:8px;box-shadow:0 1px 2px rgba(0,0,0,.08);">
+  <div style="font-size:56px;line-height:1;margin-bottom:16px;">✅</div>
+  <h1 style="font-size:22px;margin:0 0 12px;color:var(--purple);">ขอบคุณสำหรับการประเมินในครั้งนี้ค่ะ/ครับ</h1>
+  <p style="font-size:15px;color:var(--sub);max-width:420px;margin:0 auto;line-height:1.6;">
+    จะนำข้อเสนอแนะไปพัฒนาและปรับปรุงให้ดียิ่งขึ้นในครั้งต่อไป
+  </p>
+  <button id="newResponseBtn" style="
+    margin-top:28px;padding:12px 24px;background:var(--purple);color:#fff;border:none;
+    border-radius:6px;font-family:'Sarabun',sans-serif;font-size:15px;font-weight:600;cursor:pointer;">
+    ส่งคำตอบอีกครั้ง
+  </button>
+</div>
 
 </div>
 
@@ -299,14 +313,6 @@ document.querySelectorAll('.item').forEach(item=>{
       <label>รายละเอียดข้อบกพร่อง</label>
       <textarea rows="2" data-field="defect" data-item="${id}"></textarea>
     </div>
-    <div class="df">
-      <label>สาเหตุ</label>
-      <textarea rows="2" data-field="cause" data-item="${id}"></textarea>
-    </div>
-    <div class="df">
-      <label>แนวทางการปรับปรุง</label>
-      <textarea rows="2" data-field="improve" data-item="${id}"></textarea>
-    </div>
   `;
   item.appendChild(panel);
 });
@@ -325,10 +331,10 @@ function toggleDetailPanels(){
 }
 
 function recalc(){
-  const sections = {A:[1,2,3,4,5], B:[6,7,8,9,10,11,12], C:[13,14,15]};
+  const sections = {A:[1,2,3,4,5,6,7], B:[8,9,10,11,12,13,14,15], C:[16,17,18]};
   let grandTotal = 0;
   let answeredCount = 0;
-  const totalItems = 15;
+  const totalItems = 18;
 
   for(const [sec, ids] of Object.entries(sections)){
     let subtotal = 0;
@@ -352,9 +358,9 @@ function recalc(){
     gradeBox.textContent = `กรุณาให้คะแนนอีก ${totalItems - answeredCount} ข้อ`;
     return;
   }
-  if(grandTotal >= 68){ gradeBox.className='grade-box grade-1'; gradeBox.textContent='ดีเยี่ยม (ผ่านมาตรฐาน)'; }
-  else if(grandTotal >= 60){ gradeBox.className='grade-box grade-2'; gradeBox.textContent='ดี (ผ่านมาตรฐาน)'; }
-  else if(grandTotal >= 53){ gradeBox.className='grade-box grade-3'; gradeBox.textContent='พอใช้ (ควรปรับปรุง)'; }
+  if(grandTotal >= 81){ gradeBox.className='grade-box grade-1'; gradeBox.textContent='ดีเยี่ยม (ผ่านมาตรฐาน)'; }
+  else if(grandTotal >= 72){ gradeBox.className='grade-box grade-2'; gradeBox.textContent='ดี (ผ่านมาตรฐาน)'; }
+  else if(grandTotal >= 63){ gradeBox.className='grade-box grade-3'; gradeBox.textContent='พอใช้ (ควรปรับปรุง)'; }
   else{ gradeBox.className='grade-box grade-4'; gradeBox.textContent='ไม่ผ่านมาตรฐาน (ควรปรับปรุงเร่งด่วน)'; }
 }
 
@@ -363,12 +369,12 @@ document.addEventListener('change', e=>{
 });
 
 // ==================== ส่วนส่งข้อมูลเข้า Google Sheet ====================
-// แก้ URL นี้เป็น Web app URL ที่ได้จากการ Deploy Apps Script (ขั้นตอนที่ 2)
-const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyjix4DgwXUISsyvpOqLAJMUQ4XFQ_qPRbfTxmYFDfyaYNh1QaBSTdwDUM4M5tY_qj3/exec";
+// URL เดียวกับห้องชั่ง 2 (ใช้ Apps Script ตัวเดียวกัน แยกแท็บด้วย formType)
+const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzmJ4Ru_mB7PW2QnB3lAWEVXEG5Qs5BR0uvqVtRRXkcghasp28QpYAg5hs7E6Hlft2Q/exec";
 
 document.getElementById('submitBtn').addEventListener('click', async ()=>{
   const statusMsg = document.getElementById('statusMsg');
-  const sections = {A:[1,2,3,4,5], B:[6,7,8,9,10,11,12], C:[13,14,15]};
+  const sections = {A:[1,2,3,4,5,6,7], B:[8,9,10,11,12,13,14,15], C:[16,17,18]};
   const items = {};
   let answeredCount = 0;
 
@@ -380,9 +386,9 @@ document.getElementById('submitBtn').addEventListener('click', async ()=>{
     });
   }
 
-  if(answeredCount < 15){
+  if(answeredCount < 18){
     statusMsg.style.color = 'var(--bad)';
-    statusMsg.textContent = 'กรุณาให้คะแนนให้ครบทั้ง 15 ข้อก่อนส่งฟอร์ม';
+    statusMsg.textContent = 'กรุณาให้คะแนนให้ครบทั้ง 18 ข้อก่อนส่งฟอร์ม';
     return;
   }
 
@@ -392,25 +398,24 @@ document.getElementById('submitBtn').addEventListener('click', async ()=>{
 
   for(const [id, score] of Object.entries(items)){
     if(score !== "" && score <= 3){
-      const defect  = document.querySelector(`textarea[data-field="defect"][data-item="${id}"]`).value.trim();
-      const cause   = document.querySelector(`textarea[data-field="cause"][data-item="${id}"]`).value.trim();
-      const improve = document.querySelector(`textarea[data-field="improve"][data-item="${id}"]`).value.trim();
+      const defect = document.querySelector(`textarea[data-field="defect"][data-item="${id}"]`).value.trim();
 
-      if(!defect || !cause || !improve){
+      if(!defect){
         missingDetail = id;
         break;
       }
-      detailLines.push(`ข้อ ${id} (คะแนน ${score}) — รายละเอียด: ${defect} | สาเหตุ: ${cause} | แนวทางปรับปรุง: ${improve}`);
+      detailLines.push(`ข้อ ${id} (คะแนน ${score}) — รายละเอียดข้อบกพร่อง: ${defect}`);
     }
   }
 
   if(missingDetail){
     statusMsg.style.color = 'var(--bad)';
-    statusMsg.textContent = `กรุณากรอกรายละเอียดข้อบกพร่อง/สาเหตุ/แนวทางปรับปรุงของข้อ ${missingDetail} ให้ครบ (คะแนน ≤ 3 ต้องระบุ)`;
+    statusMsg.textContent = `กรุณากรอกรายละเอียดข้อบกพร่องของข้อ ${missingDetail} (คะแนน ≤ 3 ต้องระบุ)`;
     return;
   }
 
   const payload = {
+    formType: "room1",
     area: document.getElementById('area').value,
     date: document.getElementById('date').value,
     responsible: document.getElementById('responsible').value,
@@ -436,12 +441,17 @@ document.getElementById('submitBtn').addEventListener('click', async ()=>{
       headers: { 'Content-Type': 'text/plain' },
       body: JSON.stringify(payload)
     });
-    statusMsg.style.color = 'var(--good)';
-    statusMsg.textContent = 'ส่งข้อมูลสำเร็จ บันทึกลง Google Sheet แล้ว';
+    document.getElementById('formScreen').style.display = 'none';
+    document.getElementById('thankyouScreen').style.display = 'block';
+    window.scrollTo({top: 0, behavior: 'smooth'});
   } catch (err) {
     statusMsg.style.color = 'var(--bad)';
     statusMsg.textContent = 'เกิดข้อผิดพลาด: ' + err.message;
   }
+});
+
+document.getElementById('newResponseBtn').addEventListener('click', ()=>{
+  location.reload();
 });
 </script>
 </body>
